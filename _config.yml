@@ -28,8 +28,8 @@ minima:
 
 # 상단 내비게이션에 노출할 페이지 (순서대로)
 header_pages:
-  - privacy.md
   - terms.md
+  - privacy.md
 
 # ── 빌드 설정 ───────────────────────────────────
 permalink: pretty          # /privacy/ 형태의 URL
