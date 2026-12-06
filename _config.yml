@@ -1,0 +1,58 @@
+# ── 사이트 기본 정보 ─────────────────────────────
+title: Goji
+description: >-
+  Goji - 미니멀리즘 고정 지출 기록 앱의 개인정보 처리방침과 이용 약관 /
+  Privacy Policy and Terms of Use for Goji
+lang: ko
+timezone: Asia/Seoul
+
+# https://<USERNAME>.github.io/goji-legal/ 로 배포하는 경우 기준
+# 저장소 이름을 바꾸면 baseurl도 함께 바꾼다
+url: "https://CHANGE_ME.github.io"
+baseurl: "/goji-legal"
+
+# ── 앱 공통 정보 ────────────────────────────────
+# 페이지에서 {{ site.app.contact_email }} 처럼 참조해 한 곳에서 관리한다
+app:
+  name: Goji
+  package_id: com.CHANGE_ME.goji
+  developer: CHANGE_ME
+  contact_email: CHANGE_ME@example.com
+  privacy_effective_date: "2026-12-06"
+  terms_effective_date: "2026-12-06"
+
+# ── 테마 ────────────────────────────────────────
+theme: minima
+minima:
+  date_format: "%Y-%m-%d"
+
+# 상단 내비게이션에 노출할 페이지 (순서대로)
+header_pages:
+  - privacy.md
+  - terms.md
+
+# ── 빌드 설정 ───────────────────────────────────
+permalink: pretty          # /privacy/ 형태의 URL
+markdown: kramdown
+kramdown:
+  input: GFM
+
+plugins:
+  - jekyll-feed            # minima 기본 head에서 feed_meta 태그를 쓰므로 필요
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: page
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - .github/
