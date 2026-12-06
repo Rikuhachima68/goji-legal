@@ -9,7 +9,7 @@ permalink: /
 **Goji - Minimal Fixed Expenses**
 An offline app for tracking recurring expenses and getting reminders on payment days. All data stays on your device.
 
-- [개인정보 처리방침 / Privacy Policy]({{ '/privacy/' | relative_url }})
 - [이용 약관 / Terms of Use]({{ '/terms/' | relative_url }})
+- [개인정보 처리방침 / Privacy Policy]({{ '/privacy/' | relative_url }})
 
 문의 / Contact: [{{ site.app.contact_email }}](mailto:{{ site.app.contact_email }})
