@@ -1,0 +1,1 @@
+# Rikuhachima68.github.io
