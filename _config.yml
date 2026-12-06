@@ -6,20 +6,20 @@ description: >-
 lang: ko
 timezone: Asia/Seoul
 
-# https://<USERNAME>.github.io/goji-legal/ 로 배포하는 경우 기준
+# https://rikuhachima68.github.io/goji-legal/ 로 배포하는 경우 기준
 # 저장소 이름을 바꾸면 baseurl도 함께 바꾼다
-url: "https://CHANGE_ME.github.io"
+url: "https://rikuhachima68.github.io"
 baseurl: "/goji-legal"
 
 # ── 앱 공통 정보 ────────────────────────────────
 # 페이지에서 {{ site.app.contact_email }} 처럼 참조해 한 곳에서 관리한다
 app:
   name: Goji
-  package_id: com.CHANGE_ME.goji
-  developer: CHANGE_ME
-  contact_email: CHANGE_ME@example.com
-  privacy_effective_date: "2026-12-06"
-  terms_effective_date: "2026-12-06"
+  package_id: com.neruru.goji
+  developer: neruru
+  contact_email: googleplay.educated717@simplelogin.com
+  privacy_effective_date: "2027-01-01"
+  terms_effective_date: "2027-01-01"
 
 # ── 테마 ────────────────────────────────────────
 theme: minima
