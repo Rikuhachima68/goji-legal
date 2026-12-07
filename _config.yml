@@ -16,7 +16,7 @@ baseurl: "/goji-legal"
 app:
   name: Goji
   package_id: com.neruru.goji
-  developer: neruru
+  developer: Neruru
   contact_email: googleplay.educated717@simplelogin.com
   privacy_effective_date: "2027-01-01"
   terms_effective_date: "2027-01-01"
